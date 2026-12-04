@@ -376,7 +376,7 @@
           <div class="my-2.5 mx-auto w-12 h-px bg-gold/70"></div>
           <p class="text-xs text-batik font-medium">Putra Pertama dari</p>
           <p class="mt-1 text-sm font-medium text-beskap">
-            Bapak Iwan Hermawan &amp; Ibu Nurhasanah
+            Bapak Deni Mulyana &amp; Ibu Nurhasanah
           </p>
         </article>
 
@@ -586,7 +586,7 @@
             <!-- Tombol Aksi Lokasi & Kalender -->
             <div class="mt-5 flex flex-col gap-2.5">
               <a
-                href="https://www.google.com/maps/search/?api=1&query=Jl.+Kopo+Cirangrang+Gg.+Sai+RT+05+RW+01+No.+30+Masjid+Al-Muhajirin+Bandung"
+                href="https://maps.app.goo.gl/zR5y41tgsBPfVMKi7"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-maroon hover:bg-maroon-light active:scale-[0.98] text-ivory px-5 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] shadow-maroon-soft transition-all min-h-[46px]"
@@ -836,6 +836,77 @@
         </div>
       </section>
 
+<!-- =================================================================
+           7.5 AMPLOP DIGITAL / BUAT HONEYMOON
+      ================================================================== -->
+      <section id="hadiah" class="relative px-6 py-12 bg-ivory">
+        <div class="reveal text-center mb-6">
+          <p class="text-[10px] uppercase tracking-[0.28em] text-maroon font-semibold">Tanda Kasih</p>
+          <h2 class="mt-1 font-serif text-3xl font-semibold text-beskap">Buat Honeymoon</h2>
+          <p class="mt-2 text-xs leading-relaxed text-beskap/80 max-w-[320px] mx-auto">
+            Kehadiran dan doa restu sudah jadi kado terindah. Tapi kalau ada rezeki lebih buat nambahin ongkos honeymoon kami, boleh banget lewat sini:
+          </p>
+        </div>
+
+        <div class="reveal relative rounded-3xl bg-cream/90 border border-gold/50 p-6 text-center shadow-maroon-soft overflow-hidden">
+          <!-- Ornamen Sudut -->
+          <svg aria-hidden="true" class="pointer-events-none absolute top-3 left-3 w-8 h-8 text-gold/60" viewBox="0 0 40 40" fill="none">
+            <path d="M3 24V10C3 6.134 6.134 3 10 3H24" stroke="currentColor" stroke-width="1.2" />
+          </svg>
+          <svg aria-hidden="true" class="pointer-events-none absolute bottom-3 right-3 w-8 h-8 text-gold/60 rotate-180" viewBox="0 0 40 40" fill="none">
+            <path d="M3 24V10C3 6.134 6.134 3 10 3H24" stroke="currentColor" stroke-width="1.2" />
+          </svg>
+
+          <!-- Badge DANA -->
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-[#118EEA]/12 border border-[#118EEA]/30 text-[#118EEA] px-4 py-1 text-xs font-bold tracking-[0.16em] uppercase">
+            DANA
+          </span>
+
+          <!-- Nomor DANA -->
+          <p class="mt-4 font-sans text-2xl font-bold tracking-wider text-maroon select-all">
+            0851-1711-0130
+          </p>
+          <!-- Ubah nama di bawah jika akun DANA atas nama Mia atau lainnya -->
+          <p class="mt-1 text-xs font-medium text-beskap/80">
+            a.n. Taopik Hermawan
+          </p>
+
+          <!-- Tombol Salin -->
+          <button
+            type="button"
+            onclick="salinNomorDana()"
+            class="mt-5 w-full inline-flex items-center justify-center gap-2 rounded-full bg-maroon hover:bg-maroon-light active:scale-[0.98] text-ivory px-5 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] shadow-maroon-soft border border-gold/40 transition-all cursor-pointer min-h-[46px]"
+          >
+            <svg class="w-4 h-4 text-gold-soft" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+            </svg>
+            <span>Salin Nomor DANA</span>
+          </button>
+        </div>
+
+        <script>
+          function salinNomorDana() {
+            const noDana = '085117110130';
+            const tampilNotif = () => {
+              if (typeof showToast === 'function') {
+                showToast('Nomor DANA disalin! Hatur nuhun buat honeymoon-nya');
+              }
+            };
+
+            if (navigator.clipboard && window.isSecureContext) {
+              navigator.clipboard.writeText(noDana).then(tampilNotif).catch(() => {
+                if (typeof copyTextFallback === 'function') copyTextFallback(noDana);
+                tampilNotif();
+              });
+            } else {
+              if (typeof copyTextFallback === 'function') copyTextFallback(noDana);
+              tampilNotif();
+            }
+          }
+        </script>
+      </section>
+
       <!-- =================================================================
            8. PENUTUP & FOOTER BANDUNG
       ================================================================== -->
@@ -870,7 +941,7 @@
           <div class="mt-5 grid grid-cols-2 gap-3 text-[11px] text-ivory/85 border-t border-gold/25 pt-4">
             <div>
               <p class="text-[9px] uppercase tracking-[0.18em] text-gold-soft mb-0.5">Kel. Mempelai Pria</p>
-              <p class="font-medium leading-snug">Bpk. Iwan Hermawan<br />&amp; Ibu Nurhasanah</p>
+              <p class="font-medium leading-snug">Bpk. Deni Mulyana<br />&amp; Ibu Nurhasanah</p>
             </div>
             <div class="border-l border-gold/25 pl-3">
               <p class="text-[9px] uppercase tracking-[0.18em] text-gold-soft mb-0.5">Kel. Mempelai Wanita</p>
